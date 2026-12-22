@@ -1,0 +1,7 @@
+ name  | subject | marks 
+-------+---------+-------
+ Nisha | DBMS    |    44
+ Nisha | Java    |    41
+ Rahul | DBMS    |    37
+(3 rows)
+

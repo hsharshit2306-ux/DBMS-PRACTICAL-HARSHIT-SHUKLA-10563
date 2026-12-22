@@ -1,0 +1,7 @@
+ prod_id | order_id | cust_id | order_date | cust_name |  city  | qty | prod_name | price 
+---------+----------+---------+------------+-----------+--------+-----+-----------+-------
+       1 |      101 |       1 | 2026-11-02 | Mohit     | Indore |   1 | Printer   |  7000
+       2 |      101 |       1 | 2026-11-02 | Mohit     | Indore |   3 | Paper     |   300
+       2 |      102 |       2 | 2026-11-08 | Pooja     | Bhopal |   5 | Paper     |   300
+(3 rows)
+

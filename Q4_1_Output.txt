@@ -1,0 +1,11 @@
+ sid | sname | dept_id | dept_name | cid | cname | fid |    fname    | grade 
+-----+-------+---------+-----------+-----+-------+-----+-------------+-------
+   1 | Nisha |       1 | CS        |  11 | DBMS  |   7 | Dr. Iyer    | A
+   1 | Nisha |       1 | CS        |  12 | Java  |   8 | Prof. Sethi | B
+   2 | Rahul |       1 | CS        |  11 | DBMS  |   7 | Dr. Iyer    | A
+(3 rows)
+
+ sid 
+-----
+(0 rows)
+

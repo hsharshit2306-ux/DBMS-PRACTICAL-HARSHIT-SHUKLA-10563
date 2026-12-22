@@ -1,0 +1,27 @@
+ sid | name  | age | did |  city  
+-----+-------+-----+-----+--------
+   1 | Nisha |  19 |   1 | Indore
+   2 | Rahul |  20 |   1 | Indore
+   3 | Tanvi |  18 |   2 | Indore
+   4 | Mohit |  21 |   2 | Indore
+   5 | Pooja |  19 |   3 | Indore
+   6 | Yash  |  20 |   3 | Indore
+   7 | Isha  |  18 |   1 | Indore
+   8 | Dev   |  22 |   2 | Indore
+(8 rows)
+
+ eid | sid | cid | grade 
+-----+-----+-----+-------
+   1 |   1 |   1 | A
+   2 |   1 |   2 | B
+   3 |   2 |   1 | B
+   4 |   2 |   2 | A
+   5 |   3 |   3 | A
+   6 |   3 |   4 | B
+   7 |   4 |   3 | B
+   8 |   5 |   5 | A
+   9 |   5 |   6 | B
+  10 |   6 |   5 | C
+  11 |   7 |   1 | A
+(11 rows)
+

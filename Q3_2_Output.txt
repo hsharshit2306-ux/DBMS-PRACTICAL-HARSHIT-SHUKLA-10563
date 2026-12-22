@@ -1,0 +1,35 @@
+ name  | total 
+-------+-------
+ Mohit | 19300
+ Pooja |  1200
+ Yash  |   200
+ Isha  |     0
+(4 rows)
+
+ name 
+------
+(0 rows)
+
+ oid | value 
+-----+-------
+   1 | 16800
+(1 row)
+
+  month  | revenue 
+---------+---------
+ 2026-10 |   16800
+ 2026-11 |    3700
+ 2026-12 |     200
+(3 rows)
+
+  category   | total 
+-------------+-------
+ Electronics | 16800
+ Fashion     |  3700
+(2 rows)
+
+ oid | value 
+-----+-------
+   1 | 16800
+(1 row)
+

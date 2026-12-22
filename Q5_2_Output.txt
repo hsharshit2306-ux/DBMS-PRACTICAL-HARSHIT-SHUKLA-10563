@@ -1,0 +1,6 @@
+ item_id | action | old_stock | new_stock 
+---------+--------+-----------+-----------
+       1 | UPDATE |       100 |        90
+       3 | DELETE |        40 |          
+(2 rows)
+

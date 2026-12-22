@@ -1,0 +1,6 @@
+ aid | patient |  doctor   |      visit_at       | status | amount 
+-----+---------+-----------+---------------------+--------+--------
+   1 | Mohit   | Dr. Iyer  | 2026-12-01 10:00:00 | Done   | 400.00
+   2 | Pooja   | Dr. Sethi | 2026-12-02 11:00:00 | Booked |       
+(2 rows)
+

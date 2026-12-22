@@ -1,0 +1,29 @@
+ name  
+-------
+ Nisha
+ Rahul
+(2 rows)
+
+ name  
+-------
+ Nisha
+ Rahul
+(2 rows)
+
+ course_id 
+-----------
+         4
+(1 row)
+
+ name  
+-------
+ Nisha
+(1 row)
+
+ student_id 
+------------
+          1
+          2
+          3
+(3 rows)
+

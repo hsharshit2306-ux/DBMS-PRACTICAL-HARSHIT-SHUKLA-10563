@@ -1,0 +1,14 @@
+      title       | roll_no | name  
+------------------+---------+-------
+ Database Systems |      11 | Nisha
+ Database Systems |      12 | Rahul
+ Accounting       |      13 | Tanvi
+(3 rows)
+
+      title       | roll_no | name  
+------------------+---------+-------
+ Database Systems |      11 | Nisha
+ Database Systems |      12 | Rahul
+ Accounting       |      13 | Tanvi
+(3 rows)
+
